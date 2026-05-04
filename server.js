@@ -30,6 +30,11 @@ app.get("/health", (req, res) => {
   res.json({ status: "ok", message: "Coinbase Clone API is running" });
 });
 
+console.log(
+  "Checking URI:",
+  process.env.MONGODB_URI ? "URI is found" : "URI is MISSING",
+);
+
 /// Connect to MongoDB
 mongoose
   .connect(process.env.MONGODB_URI) // Removed the local fallback for safety on Render
