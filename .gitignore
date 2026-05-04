@@ -1,2 +1,8 @@
 node_modules
+<<<<<<< HEAD
 .env
+=======
+dist
+.env
+.env.local
+>>>>>>> 529d71f (intial frontend)
